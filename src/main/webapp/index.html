@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Arena &amp; Tabletop Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="brand">
+        <span class="logo" aria-hidden="true">♟</span>
+        <div>
+            <h1>Arena &amp; Tabletop Hub</h1>
+            <p>Torneos, salas y material</p>
+        </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Secciones">
+        <button role="tab" data-tab="torneos" aria-selected="true">Torneos</button>
+        <button role="tab" data-tab="jugadores" aria-selected="false">Jugadores</button>
+        <button role="tab" data-tab="salas" aria-selected="false">Salas</button>
+        <button role="tab" data-tab="material" aria-selected="false">Material</button>
+    </nav>
+</header>
+
+<main>
+    <section class="section-head">
+        <h2 id="section-title">Torneos</h2>
+        <button id="btn-new" class="btn primary">+ Nuevo</button>
+    </section>
+    <div id="content" aria-live="polite"></div>
+</main>
+
+<dialog id="dialog">
+    <form method="dialog" id="dialog-form" novalidate>
+        <header class="dialog-head">
+            <h3 id="dialog-title"></h3>
+            <button type="button" class="icon-btn" id="dialog-close" aria-label="Cerrar">✕</button>
+        </header>
+        <div id="dialog-body"></div>
+        <p id="dialog-error" class="form-error" role="alert" hidden></p>
+        <footer class="dialog-foot" id="dialog-foot"></footer>
+    </form>
+</dialog>
+
+<div id="toasts" class="toasts" aria-live="assertive"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
